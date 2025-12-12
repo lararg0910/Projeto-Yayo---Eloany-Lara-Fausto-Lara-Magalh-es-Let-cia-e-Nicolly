@@ -1,0 +1,289 @@
+/* ============================================================
+   RESET GERAL
+============================================================ */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg: #fafaea;
+    --card: #fff;
+    --accent: #105239;
+    --muted: #6b6b6b;
+    --max: 1200px;
+}
+
+/* ============================================================
+   BASE
+============================================================ */
+body {
+    font-family: Inter, Arial, sans-serif;
+    background: var(--bg);
+    color: #222;
+    line-height: 1.6;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 224px);
+}
+
+/* ============================================================
+   CONTAINER
+============================================================ */
+.container {
+    width: min(100%, 1200px);
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* ============================================================
+   HEADER
+============================================================ */
+.header{
+  background:#b2eca0bd;
+  border-bottom:4px solid #e6e6e6;
+  position: sticky;
+  top:0;
+  left: 0;
+  z-index:100;
+  width: 1600px;
+  background-size: cover;
+}
+.header-container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 0;
+  width:90%;
+  max-width: 1600px;
+  margin:0;
+}
+.logo{width:150px;height:120px;}
+
+/* Desktop nav */
+.nav{
+  display:flex;
+  gap:24px;
+  align-items: center;
+}
+.nav a{
+  text-decoration:none;
+  font-family: Inter, Arial, sans-serif;
+  color:#222;
+  font-weight:600;
+  font-size:20px;
+}
+.nav a:hover{
+  color:#fdfcea;
+}
+/* Buttons (mobile menu) */
+.menu-btn, .menu-close{
+  border:0;
+  background:none;
+  font-size:28px;
+  cursor:pointer;
+  display:none;
+}
+
+/* ============================================================
+   FOOTER
+============================================================ */
+.rodape {
+    background: #b2eca0bd;
+    border-top: 1px solid #e6e6e6;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* ============================================================
+   BOTÃO VOLTAR AO TOPO
+============================================================ */
+#btnTopo {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    width: 80px;
+    height: 80px;
+    background-color: #b2eca0bd;
+    color: #000;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 40px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(31, 168, 31, 0.25);
+    transition: 0.3s;
+    z-index: 200;
+}
+
+#btnTopo:hover {
+    transform: scale(1.1);
+}
+
+/* ============================================================
+   HISTÓRIAS (seção e formulário)
+============================================================ */
+
+/* CAIXA PADRÃO */
+.historias,
+.historias-form {
+    background: #fff;
+    padding: 30px 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    width: 100%;
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+/* TÍTULOS */
+.historias h2,
+.historias-form h2 {
+    font-size: 1.7rem;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.section-intro {
+    margin-bottom: 25px;
+    color: #555;
+}
+
+/* GRID DE RELATOS */
+.historias-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+/* CARDS */
+.historias-grid article {
+    background: #fafafa;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    border: 1px solid #eee;
+}
+
+.historias-grid article img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+
+.historias-grid article h3 {
+    margin-top: 12px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.historias-grid article p {
+    margin-top: 6px;
+    color: #555;
+}
+
+/* ============================================================
+   FORMULÁRIO DE RELATOS
+============================================================ */
+.form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.form-row label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+textarea,
+select {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.checkbox {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.form-actions {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* BOTÕES */
+.enviar {
+    background: rgba(37, 194, 37, 0.25);
+    color: white;
+}
+
+.enviar:hover {
+    background: rgba(31, 168, 31, 0.25);
+}
+
+.limpar {
+    background: #ccc;
+    color: #333;
+}
+
+.limpar:hover {
+    background: #a5a5a5;
+}
+
+/* ============================================================
+   RESPONSIVIDADE
+============================================================ */
+@media (max-width: 720px) {
+
+    .nav {
+        display: none;
+    }
+
+    .menu-btn,
+    .menu-close {
+        display: block;
+    }
+
+    .nav.active {
+        display: flex;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 78vw;
+        height: 100vh;
+        background: #fff;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 28px;
+        box-shadow: -4px 0 18px rgba(0, 0, 0, 0.08);
+    }
+}
